@@ -1,16 +1,35 @@
-## Hi there 👋
+# Hi, I'm Noor Khalid 👋
 
-<!--
-**noorkhalid448/noorkhalid448** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Frontend Developer | JavaScript & React.js
 
-Here are some ideas to get you started:
+I'm a passionate frontend developer focused on building modern, responsive, and user-friendly web applications.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 💻 Tech Stack
+
+- HTML5
+- CSS3
+- JavaScript
+- React.js
+- Git & GitHub
+- Tailwind CSS
+
+### 🚀 My Projects
+
+- **IRONPULSE** – Fitness website built with React.
+- **Royal Bites** – Restaurant website.
+- **DocSpace** – Document management application.
+
+### 🌱 Currently Learning
+
+- Advanced React.js
+- Modern JavaScript
+- Frontend Development
+
+### 📫 Contact Me
+
+- Email: khalidkambo870@gmail.com
+- GitHub: https://github.com/noorkhalid448
+
+---
+
+⭐ Thanks for visiting my profile!
