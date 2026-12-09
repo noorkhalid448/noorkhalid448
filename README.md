@@ -6,12 +6,7 @@ I'm a passionate frontend developer focused on building modern, responsive, and 
 
 ### 💻 Tech Stack
 
-- HTML5
-- CSS3
-- JavaScript
-- React.js
-- Git & GitHub
-- Tailwind CSS
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 
 ### 🚀 My Projects
 
